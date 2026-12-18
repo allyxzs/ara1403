@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1403 Eclipse Scout logo">
+<rect width="240" height="240" rx="52" fill="#160a10"/>
+<circle cx="105" cy="120" r="72" fill="#fb7185"/>
+<circle cx="105" cy="120" r="72" fill="none" stroke="#fda4af" stroke-width="3" opacity="0.7"/>
+<circle cx="148" cy="104" r="66" fill="#09090b"/>
+<circle cx="148" cy="104" r="66" fill="none" stroke="#a78bfa" stroke-width="3" opacity="0.8"/>
+<circle cx="52" cy="52" r="4" fill="#fff1f2"/><circle cx="196" cy="188" r="4" fill="#fff1f2"/>
+<circle cx="206" cy="60" r="3" fill="#fda4af"/><circle cx="40" cy="196" r="3" fill="#a78bfa"/>
+<text x="120" y="226" text-anchor="middle" font-family="monospace" font-size="17" font-weight="700" fill="#fecdd3">ARA 1403</text>
+</svg>
